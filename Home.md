@@ -1,7 +1,7 @@
 Welcome to the MultimediaDesktop(分布式多媒体共享平台) wiki!
 
 ## 1、[运行环境](https://github.com/wu560130911/MultimediaDesktop/wiki/%E9%A1%B9%E7%9B%AE%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83)
-## 2、[采用的技术和系统构架](https://github.com/wu560130911/MultimediaDesktop/wiki/%E9%A1%B9%E7%9B%AE%E9%87%87%E7%94%A8%E7%9A%84%E6%8A%80%E6%9C%AF)
+## 2、[采用的技术和系统构架](https://github.com/wu560130911/MultimediaDesktop/wiki/%E9%87%87%E7%94%A8%E7%9A%84%E6%8A%80%E6%9C%AF%E5%92%8C%E7%B3%BB%E7%BB%9F%E6%9E%84%E6%9E%B6)
 ## 3、[如何部署](https://github.com/wu560130911/MultimediaDesktop/wiki/%E5%A6%82%E4%BD%95%E9%83%A8%E7%BD%B2%E9%A1%B9%E7%9B%AE)
 ## 4、如何发布
 ## 5、创新点和功能
