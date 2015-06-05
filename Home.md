@@ -6,4 +6,4 @@ Welcome to the MultimediaDesktop(分布式多媒体共享平台) wiki!
 ## 4、[如何发布](https://github.com/wu560130911/MultimediaDesktop/wiki/%E5%A6%82%E4%BD%95%E5%8F%91%E5%B8%83)
 ## 5、[创新点和功能](https://github.com/wu560130911/MultimediaDesktop/wiki/%E5%88%9B%E6%96%B0%E7%82%B9%E5%92%8C%E5%8A%9F%E8%83%BD)
 ## 6、运行截图
-## 7、参与开发和赞助
+## 7、[参与开发和赞助](https://github.com/wu560130911/MultimediaDesktop/wiki/%E5%8F%82%E4%B8%8E%E5%BC%80%E5%8F%91%E5%92%8C%E8%B5%9E%E5%8A%A9)
